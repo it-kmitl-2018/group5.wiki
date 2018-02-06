@@ -1,0 +1,9 @@
+- Step 1 สร้าง Issues
+- Step 2 เข้าไปที่ Command
+- Step 3 สร้าง branch : git branch [ชื่อ branch] ==> ex git branch EDIT-convention
+- Step 4 เลือก branch ที่สร้าง : git checkout [ชื่อ branch] ==> ex git checkout EDIT-convention
+- Step 5 แก้ไขไฟล์ : vi [ชื่อไฟล์]
+- Step 6 add ปกติ
+- Step 7 commit : git commit -m "....."
+- Step 8 push ไปที่ branch :  git push --set-upstream origin [ชื่อ branch]
+- Step 9 มา Pull request หน้าเว็บอย่าลืมใส่คอมเม้นให้อ่านออก
