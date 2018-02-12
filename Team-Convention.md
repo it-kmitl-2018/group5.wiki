@@ -8,15 +8,15 @@
 ### การเว้นบรรทัด
 - 1 white space ก่อนปีกกาเปิด
 ```
-fun method1() {} 
+public void method1() {} 
 if (a + b = c) {}
 ```
 - เว้นบรรทัด 1 บรรทัดระหว่างmethod เพื่อแยกให้เป็นสัดส่วน
 ```
-fun method1() {
+public void method1() {
     }
 
-fun method2() {
+public void method2() {
     }
 ```
 - ในการตั้งเงื่อนไขเราจะเว้น white space แบบนี้
