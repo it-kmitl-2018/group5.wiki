@@ -47,6 +47,6 @@ public int one() {
 ```
 package test.test.test;
 
-import java.util;
+import java.util.*;
 ```
 - เว้นวรรค 1 ครั้งระหว่าง condition และใน 1 บรรทัดจะมีไม่เกิน 3 condition ถ้าเกินก็เว้นบรรทัดลงไป
