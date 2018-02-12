@@ -27,15 +27,26 @@ if (ch == 'a' || ch == 'e' || ch == 'i'
 ### การตั้งชื่อ
 - ชื่อ class ชื่อ แพคเกต ขึ้นต้นตัวใหญ่
 ```
-package Week1
+package Week1;
 
-class Count_vowel {
+public class Count_vowel {
 }
 ```
 - ในการตั้งชื่อทุกอย่างในโปรเจดจะใช้อันเดอร์สกอร์และหลังอันเดอร์สกอร์จะเป็นตัวเล็ก เช่น variable_example
-- ตัวแปรทั้งหมดจะต้องมีความหมาย
+- ตัวแปรทั้งหมดจะต้องสื่อความหมาย
 ### อื่นๆ
 - จำกัดตัวอักษร 100 ตัวอักษรต่อ 1 บรรทัด
 - ถ้าจะมีคอมเม้นของ method จะคอมเม้นข้างใต้ชื่อ method เพื่อบอกว่า method นั้นทำงานอย่างไร
+```
+public int one() {
+    //This method is return 0
+    return 0;
+}
+```
 - ถ้าต้องมีการ import จะเอาส่วนของ import ไว้ใต้ package
+```
+package test.test.test;
+
+import java.util;
+```
 - เว้นวรรค 1 ครั้งระหว่าง condition และใน 1 บรรทัดจะมีไม่เกิน 3 condition ถ้าเกินก็เว้นบรรทัดลงไป
