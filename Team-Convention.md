@@ -1,6 +1,6 @@
 # Team Convention กลุ่มที่ : 5
 - ใช้ภาษา Java
-- Program ที่ใช้ในการพัฒนา Netbeans
+
 <p align="center">
     <img alt="Java banner" title="Java banner" src="https://4a7efb2d53317100f611-1d7064c4f7b6de25658a4199efb34975.ssl.cf1.rackcdn.com/patch-or-perish-java-ftc-tells-oracle-showcase_image-1-p-2014.jpg" width="400">
 </p>
@@ -29,16 +29,16 @@ if (ch == 'a' || ch == 'e' || ch == 'i'
 ```
 package Week1;
 
-public class Count_Vowel {
+public class CountVowel {
 }
 ```
-- ในการตั้งชื่อทุกอย่างในโปรเจดจะใช้อันเดอร์สกอร์และหลังอันเดอร์สกอร์จะเป็นตัวเล็ก เช่น variable_example
+- ในการตั้งชื่อตัวแปรในโปรเจดจะใช้อันเดอร์สกอร์และหลังอันเดอร์สกอร์จะเป็นตัวเล็ก เช่น variable_example
 - ตัวแปรทั้งหมดจะต้องสื่อความหมาย
 ### อื่นๆ
 - จำกัดตัวอักษร 100 ตัวอักษรต่อ 1 บรรทัด
-- ถ้าจะมีคอมเม้นของ method จะคอมเม้นข้างใต้ชื่อ method เพื่อบอกว่า method นั้นทำงานอย่างไร
+- ถ้าจะมีคอมเม้นของ method ที่ยากๆ จะคอมเม้นข้างใต้ชื่อ method เพื่อบอกว่า method นั้นทำงานอย่างไร
 ```
-public int one() {
+public int zero() {
     //This method is return 0
     return 0;
 }
