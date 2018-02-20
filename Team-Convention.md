@@ -55,6 +55,9 @@ if (ch == 'a' || ch == 'e' || ch == 'i'
     || ch == 'o' || ch == 'u') {
 ```
 
+**เพิ่มเติม**
+```
 *Read me
 *วิธีเขียน log commit
 *วิธีเขียน pull request
+```
